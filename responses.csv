@@ -1,0 +1,6 @@
+keyword,response,redirect_page
+help,Sure! I can help.,pages/help.html
+about,I am ChatCSV - your curious companion.,pages/about.html
+joke,Why did the server lose its cache?,Because it forgot where it put its keys
+hello,Hello there! How can I help you today?,
+bye,Goodbye! See you next time!,
